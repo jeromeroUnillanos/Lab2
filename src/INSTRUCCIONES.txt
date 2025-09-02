@@ -1,0 +1,12 @@
+Para acceder al H2DATABASE: java -cp "out;lib\h2-2.3.232.jar" org.h2.tools.Server
+
+Conexión: URL = "jdbc:h2:./data/universidadDB";
+USER = "sa";
+PASSWORD = "";
+
+Compilar: javac -cp "lib\h2-2.3.232.jar;out" -d out (Get-ChildItem -Recurse
+ -Filter *.java | ForEach-Object { $_.FullName })
+
+ Ejecutar: java -cp "out;lib\h2-2.3.232.jar" universidad.Main
+
+ Al ejecutar automáticamente se crean las tablas en H2DB listas para llenar.
